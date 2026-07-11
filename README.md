@@ -43,9 +43,6 @@ hasta el backend.
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
----
 
-## 📌 Proyectos destacados
 
-- **[Proyecto-Guias-Turisticos](https://github.com/JavieraGGarcia/Proyecto-Guias-Turisticos)** — Sitio web responsivo sobre viajes por Japón (HTML, CSS, JS)
-- **[Formulario-supermercado](https://github.com/JavieraGGarcia/Formulario-supermercado)** — Formulario con cálculo automático de IVA (HTML, CSS, JS)
+
