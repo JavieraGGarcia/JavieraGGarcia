@@ -17,20 +17,28 @@ hasta el backend.
 
 ## Tecnologías y herramientas 👩🏻‍💻
 
-### Frontend
-[![](https://skillicons.dev/icons?i=html,css,js&theme=light)](https://skillicons.dev)
 
-### Backend
-[![](https://skillicons.dev/icons?i=python,java&theme=light)](https://skillicons.dev)
+**Frontend**
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### Desarrollo Móvil
-[![](https://skillicons.dev/icons?i=kotlin,androidstudio&theme=light)](https://skillicons.dev)
+**Backend**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
 
-### Bases de Datos
-[![](https://skillicons.dev/icons?i=mysql&theme=light)](https://skillicons.dev)
+**Móvil**
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-### Herramientas
-[![](https://skillicons.dev/icons?i=git,github,vscode&theme=light)](https://skillicons.dev)
+**Bases de datos**
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+**Herramientas**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+
 
 ---
 
@@ -39,8 +47,6 @@ hasta el backend.
 - **[Proyecto-Guias-Turisticos](https://github.com/JavieraGGarcia/Proyecto-Guias-Turisticos)** — Sitio web responsivo sobre viajes por Japón (HTML, CSS, JS)
 - **[Formulario-supermercado](https://github.com/JavieraGGarcia/Formulario-supermercado)** — Formulario con cálculo automático de IVA (HTML, CSS, JS)
 
----
 
-## 📊 Mis estadísticas
 
-[![Javiera's GitHub stats](https://github-readme-stats.vercel.app/api?username=JavieraGGarcia&show_icons=true&theme=default)](https://github.com/JavieraGGarcia)
+
