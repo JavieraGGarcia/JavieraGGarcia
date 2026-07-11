@@ -1,16 +1,50 @@
-## Hi there 👋
+### ¡Hola! Soy Javiera 👋
 
-<!--
-**JavieraGGarcia/JavieraGGarcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista Programadora recién titulada, especializada en desarrollo **web y móvil**. 
+Me apasiona construir soluciones funcionales de principio a fin, desde el frontend 
+hasta el backend.
 
-Here are some ideas to get you started:
+- 🔭 Actualmente trabajando en proyectos de desarrollo Full Stack
+- 🌱 Con formación complementaria en Conectividad y Redes
+- 💬 Puedo ayudarte con: HTML5, CSS3, JavaScript, Python, Java, Kotlin
+- 📍 Concepción, Chile
+- 💼 Disponible para trabajo presencial, remoto o híbrido — Full-time
+- 📫 Contáctame: javieragutierrez.ap2026@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tecnologías y herramientas
+
+**Frontend**
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Backend**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
+
+**Móvil**
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+**Bases de datos**
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+**Herramientas**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+
+---
+
+### 📌 Proyectos destacados
+
+- **[Proyecto-Guias-Turisticos](https://github.com/JavieraGGarcia/Proyecto-Guias-Turisticos)** — Sitio web responsivo sobre viajes por Japón (HTML, CSS, JS)
+- **[Formulario-supermercado](https://github.com/JavieraGGarcia/Formulario-supermercado)** — Formulario con cálculo automático de IVA (HTML, CSS, JS)
+
+---
+
+### 🔗 Conecta conmigo
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javiera-gutierrez-garc%C3%ADa-00733b415/)
