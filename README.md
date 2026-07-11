@@ -11,6 +11,7 @@ hasta el backend.
 
 - 🔭 Buscando activamente oportunidades como Desarrolladora Full Stack
 - 🌱 Con formación complementaria en Conectividad y Redes
+- 🌱 Actualmente profundizando en: React y Django
 - 📍 Concepción, Chile
 - 💼 Disponible para trabajo presencial, remoto o híbrido — Full-time
 - 📫 Contacto: **javieragutierrez.ap2026@gmail.com**
@@ -20,6 +21,12 @@ hasta el backend.
 
 ---
 
+## 📚 Actualmente aprendiendo
+
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
+
+---
 ## Tecnologías y herramientas 👩🏻‍💻
 
 ### Frontend
