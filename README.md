@@ -9,7 +9,7 @@ Analista Programadora recién titulada, especializada en desarrollo **web y móv
 Me apasiona construir soluciones funcionales de principio a fin, desde el frontend 
 hasta el backend.
 
-- 🔭 Actualmente trabajando en proyectos de desarrollo Full Stack
+- 🔭 Buscando activamente oportunidades como Desarrolladora Full Stack
 - 🌱 Con formación complementaria en Conectividad y Redes
 - 📍 Concepción, Chile
 - 💼 Disponible para trabajo presencial, remoto o híbrido — Full-time
@@ -30,6 +30,7 @@ hasta el backend.
 ### Backend
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
 ### Móvil
 ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -37,6 +38,8 @@ hasta el backend.
 ### Bases de datos
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 ### Herramientas
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
