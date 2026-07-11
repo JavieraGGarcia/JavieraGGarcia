@@ -6,45 +6,41 @@ hasta el backend.
 
 - 🔭 Actualmente trabajando en proyectos de desarrollo Full Stack
 - 🌱 Con formación complementaria en Conectividad y Redes
-- 💬 Puedo ayudarte con: HTML5, CSS3, JavaScript, Python, Java, Kotlin
 - 📍 Concepción, Chile
 - 💼 Disponible para trabajo presencial, remoto o híbrido — Full-time
-- 📫 Contáctame: javieragutierrez.ap2026@gmail.com
+- 📫 Contacto: **javieragutierrez.ap2026@gmail.com**
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javiera-gutierrez-garc%C3%ADa-00733b415/)
+[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:javieragutierrez.ap2026@gmail.com)
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+## Tecnologías y herramientas 👩🏻‍💻
 
-**Frontend**
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### Frontend
+[![](https://skillicons.dev/icons?i=html,css,js&theme=light)](https://skillicons.dev)
 
-**Backend**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
+### Backend
+[![](https://skillicons.dev/icons?i=python,java&theme=light)](https://skillicons.dev)
 
-**Móvil**
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+### Desarrollo Móvil
+[![](https://skillicons.dev/icons?i=kotlin,androidstudio&theme=light)](https://skillicons.dev)
 
-**Bases de datos**
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+### Bases de Datos
+[![](https://skillicons.dev/icons?i=mysql&theme=light)](https://skillicons.dev)
 
-**Herramientas**
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+### Herramientas
+[![](https://skillicons.dev/icons?i=git,github,vscode&theme=light)](https://skillicons.dev)
 
 ---
 
-### 📌 Proyectos destacados
+## 📌 Proyectos destacados
 
 - **[Proyecto-Guias-Turisticos](https://github.com/JavieraGGarcia/Proyecto-Guias-Turisticos)** — Sitio web responsivo sobre viajes por Japón (HTML, CSS, JS)
 - **[Formulario-supermercado](https://github.com/JavieraGGarcia/Formulario-supermercado)** — Formulario con cálculo automático de IVA (HTML, CSS, JS)
 
 ---
 
-### 🔗 Conecta conmigo
+## 📊 Mis estadísticas
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javiera-gutierrez-garc%C3%ADa-00733b415/)
+[![Javiera's GitHub stats](https://github-readme-stats.vercel.app/api?username=JavieraGGarcia&show_icons=true&theme=default)](https://github.com/JavieraGGarcia)
