@@ -1,4 +1,5 @@
-![Github Banner](https://github.com/Jaydeep-Yadav/Jaydeep-Yadav/blob/main/banner.png)
+
+![Github Banner](https://github.com/user-attachments/assets/2334f2a2-4b3a-43ed-b668-ab4fd77e1136)
 <h1 align="center">¡Hola! Soy Javiera <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%237C3AED&size=25&center=true&vCenter=true&width=600&height=100&lines=Analista+Programadora;Desarrolladora+Web+%26+M%C3%B3vil;Full+Stack+Developer;T%C3%A9cnico+INACAP+2025;Disponible+Full-time;Siempre+aprendiendo+cosas+nuevas"></a>
